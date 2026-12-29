@@ -8,7 +8,7 @@
   "description": "Local desktop companions for CapriCore",
   "license": "GPL-3.0-only",
   "dependencies": {
-    "diff": "9.0.0",
+    "diff": "10.0.1",
     "ignore": "7.0.18",
     "koffi": "3.5.1",
     "libopus-wasm": "0.5.2",
